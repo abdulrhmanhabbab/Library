@@ -1,0 +1,15 @@
+/.env
+/.env.*
+!/.env.example
+/auth.json
+/vendor/
+/node_modules/
+/database/*.sqlite*
+/public/hot
+/public/storage
+/.phpunit.cache/
+/.phpunit.result.cache
+/storage/*.key
+/.idea/
+/.vscode/
+/START.cmd
